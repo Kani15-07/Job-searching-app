@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Jobs - Job Search</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootswatch/4.5.2/lux/bootstrap.min.css">
+</head>
+<body class="container mt-4">
+    <h1 class="text-center text-primary">🔍 Available Jobs</h1>
+    <hr>
+    <form th:action="@{/saveJob}" th:object="${job}" method="post" class="col-md-6 mx-auto">
+        <div class="form-group">
+            <label>Job Title</label>
+            <input type="text" th:field="*{title}" class="form-control" required />
+        </div>
+        <div class="form-group">
+            <label>Company</label>
+            <input type="text" th:field="*{company}" class="form-control" required />
+        </div>
+        <div class="form-group">
+            <label>Location</label>
+            <input type="text" th:field="*{location}" class="form-control" required />
+        </div>
+        <div class="form-group">
+            <label>Salary ($)</label>
+            <input type="number" th:field="*{salary}" class="form-control" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Post Job</button>
+    </form>
+    <hr>
+    <table class="table table-hover">
+        <thead class="thead-dark">
+            <tr>
+                <th>Title</th>
+                <th>Company</th>
+                <th>Location</th>
+                <th>Salary</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="j : ${jobs}">
+                <td th:text="${j.title}"></td>
+                <td th:text="${j.company}"></td>
+                <td th:text="${j.location}"></td>
+                <td th:text="${j.salary}"></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

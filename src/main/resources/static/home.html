@@ -1,0 +1,66 @@
+<div id="homePage">
+            <div class="search-box">
+                <h3>Find Your Dream Job</h3>
+                <input type="text" placeholder="Job title, keywords..." id="quickSearch">
+                <select id="quickLocation">
+                    <option value="">All Locations</option>
+                    <option value="new-york">New York</option>
+                    <option value="san-francisco">San Francisco</option>
+                    <option value="london">London</option>
+                    <option value="remote">Remote</option>
+                </select>
+                <button onclick="showSearch()">Search Jobs</button>
+            </div>
+
+
+            <div class="box">
+                <h3>Featured Jobs</h3>
+                
+                <p><span class="company">Google</span><br>
+                <strong>Senior Software Engineer</strong><br>
+                <span class="location">Mountain View, CA</span><br>
+                <span class="job-type">Full-time</span> <span class="urgent">Urgent Hiring</span><br>
+                <span class="salary">$140,000 - $180,000 per year</span><br>
+                <button onclick="showJobDetails('google-swe')">View Details</button>
+                <button onclick="showSearch()">Apply Now</button></p>
+                
+                <p><span class="company">Microsoft</span><br>
+                <strong>Product Manager</strong><br>
+                <span class="location">Seattle, WA</span><br>
+                <span class="job-type">Full-time</span><br>
+                <span class="salary">$120,000 - $160,000 per year</span><br>
+                <button onclick="showJobDetails('microsoft-pm')">View Details</button>
+                <button onclick="showSearch()">Apply Now</button></p>
+                
+                <p><span class="company">Amazon</span><br>
+                <strong>Data Scientist</strong><br>
+                <span class="location">Remote</span><br>
+                <span class="job-type">Full-time</span><br>
+                <span class="salary">$130,000 - $170,000 per year</span><br>
+                <button onclick="showJobDetails('amazon-ds')">View Details</button>
+                <button onclick="showSearch()">Apply Now</button></p>
+            </div>
+
+
+            <div class="box">
+                <h3>Why Choose Our Platform</h3>
+                <p>• Over 50,000 active job listings<br>
+                • Direct connections with top employers<br>
+                • AI-powered job matching<br>
+                • Resume building tools<br>
+                • Interview preparation resources</p>
+            </div>
+
+
+            <div class="box">
+                <h3>Popular Categories</h3>
+                <p>
+                <button onclick="searchByCategory('technology')">Technology (15,234 jobs)</button>
+                <button onclick="searchByCategory('healthcare')">Healthcare (8,567 jobs)</button>
+                <button onclick="searchByCategory('finance')">Finance (6,890 jobs)</button><br><br>
+                <button onclick="searchByCategory('marketing')">Marketing (5,432 jobs)</button>
+                <button onclick="searchByCategory('sales')">Sales (4,321 jobs)</button>
+                <button onclick="searchByCategory('education')">Education (3,210 jobs)</button>
+                </p>
+            </div>
+        </div>
